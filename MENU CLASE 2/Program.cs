@@ -10,7 +10,8 @@
                 MostrarMenu();
                 opcion = PedirTexto("Ingrese una opcion >");
                 switch (opcion) {
-                    case "1"
+                    case "1":
+                        Console.WriteLine("Ingrese numero para la suma");
             }
 
         }
